@@ -6,5 +6,5 @@ class Product < ApplicationRecord
     has_rich_text :description
 
     validates :name, presence: true
-    validates :inventory_count, numericality: { grater_than_or_equal_to: 0 }
+    validates :inventory_count, numericality: { greater_than_or_equal_to: 0 }
 end
