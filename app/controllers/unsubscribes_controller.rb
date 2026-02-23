@@ -1,5 +1,5 @@
 # app/controllers/unsubscribes_controller.rb
-class UnsubscribesController < ApplicationControleller
+class UnsubscribesController < ApplicationController
   allow_unauthenticated_access
   before_action :set_subscriber
 
