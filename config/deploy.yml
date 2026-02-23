@@ -2,7 +2,7 @@
 service: store
 
 # Name of the container image.
-image: angel/store
+image: jangelmm/store
 
 # Deploy to these servers.
 servers:
