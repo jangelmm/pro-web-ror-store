@@ -20,10 +20,10 @@ servers:
 proxy:
   host: 192.168.1.20
   ssl: false
-  # Aquí es donde realmente abrimos el puerto en tu servidor TUX
-  options:
-    - "--publish 8390:80"
-    - "--publish 443:443"
+  app_port: 3000
+  publish:
+    - "8390:80"
+    
 # Credentials for your image host.
 registry:
   # Specify the registry server, if you're not using Docker Hub
