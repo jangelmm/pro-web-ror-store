@@ -20,10 +20,11 @@ servers:
 proxy:
   host: 192.168.1.20
   ssl: false
-  # Mapea el puerto 3001 de tu servidor al 80 interno del proxy
-  publish:
-    - "3001:80"
-    
+  # Aquí es donde le dices a Docker qué puertos abrir en el servidor host
+  options:
+    - "--publish 3001:80"
+    - "--log-opt max-size=10m"
+
 # Credentials for your image host.
 registry:
   # Specify the registry server, if you're not using Docker Hub
