@@ -2,12 +2,12 @@
 service: store
 
 # Name of the container image.
-image: your-user/store
+image: angel/store
 
 # Deploy to these servers.
 servers:
   web:
-    - 192.168.0.1
+    - 192.168.1.20
   # job:
   #   hosts:
   #     - 192.168.0.1
@@ -25,7 +25,7 @@ proxy:
 registry:
   # Specify the registry server, if you're not using Docker Hub
   # server: registry.digitalocean.com / ghcr.io / ...
-  username: your-user
+  username: jangelmm
 
   # Always use an access token rather than real password when possible.
   password:
@@ -88,8 +88,8 @@ builder:
   #   - RAILS_MASTER_KEY
 
 # Use a different ssh user than root
-# ssh:
-#   user: app
+ssh:
+  user: angel
 
 # Use accessory services (secrets come from .kamal/secrets).
 # accessories:
