@@ -18,9 +18,12 @@ servers:
 #
 # Note: If using Cloudflare, set encryption mode in SSL/TLS setting to "Full" to enable CF-to-app encryption.
 proxy:
-  ssl: false # Solo para pruebas ya que es true
-  host: 192.168.1.20:8390
-
+  host: 192.168.1.20
+  ssl: false
+  # Aquí es donde realmente abrimos el puerto en tu servidor TUX
+  options:
+    - "--publish 8390:80"
+    - "--publish 443:443"
 # Credentials for your image host.
 registry:
   # Specify the registry server, if you're not using Docker Hub
